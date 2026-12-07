@@ -1,0 +1,7 @@
+# Alles ignorieren ...
+*
+# ... ausser Ordnern, Markdown, HTML und Repo-Dateien
+!*/
+!*.md
+!*.html
+!.gitignore
