@@ -10,9 +10,10 @@ Arbeitsquelle sind die Claude-Projekte. Dieses Repo ist nur ein Backup mit Versi
 Screenshots, PDFs und andere Originale.
 
 ## Ablauf
-1. Im jeweiligen Claude-Projekt `/git-backup` aufrufen (ca. einmal im Monat, pro Projekt).
+1. Im jeweiligen Claude-Projekt `/git-backup-md` aufrufen (ca. einmal im Monat, pro Projekt).
 2. Hier `git add -A`, `git commit`, `git push`.
 
 ## Projekte
 | Projekt | Ordner | Letztes Backup | Dateien |
 |---|---|---|---|
+| Trading Sweep Setup | `trading-sweep-setup/` | 2026-12-07 16:05 | 55 |
