@@ -16,4 +16,4 @@ Screenshots, PDFs und andere Originale.
 ## Projekte
 | Projekt | Ordner | Letztes Backup | Dateien |
 |---|---|---|---|
-| Trading Sweep Setup | `trading-sweep-setup/` | 2026-12-07 16:05 | 55 |
+| Trading Sweep Setup | `trading-sweep-setup/` | 2026-12-07 16:26 | 55 |

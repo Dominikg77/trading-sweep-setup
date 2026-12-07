@@ -8,3 +8,5 @@
 !*.csv
 !*.json
 !.gitignore
+# Skill-Ordner komplett (inkl. Skripte und Assets)
+!**/skills/**
