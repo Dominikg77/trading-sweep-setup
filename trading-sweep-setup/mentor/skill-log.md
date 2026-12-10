@@ -70,3 +70,11 @@
 | 2026-12-02 | /nq-trade-research | shift | 1 | 10.11.: «Shift etwas schwach» selbst; dass das Push-Tief ~27998 erst um ~16:13 brach (Shift fehlte), nach Hinweis-Frage |
 | 2026-12-02 | /nq-trade-research | erschoepfung | 2 | 10.11.: «Volumen nimmt ab, Delta nicht mehr stark, Push wird gehalten» (+135 → +17) selbst |
 | 2026-12-02 | /nq-trade-research | stufe | 2 | 10.11.: kein Trade selbst richtig entschieden |
+| 2026-12-08 | /nq-prep-session-live | kontext-level | 2 | 08.12. live: Range-Tag (Fed Mi), Risk neutral (Babypips 40) und Tagestief 26413 selbst; Location 26484–26495 zuerst als Long-Level statt Retest-Zone; 3. Test 26715 im Short-Szenario nicht gezählt |
+| 2026-12-08 | /nq-tag-review-live | kontext-level | 1 | 08.12. live: H1 26743.25 selbst; Retest-Zone im M1 (Mitte 26616–26626) statt M5-150er-Zone ~26658–26670 gewählt, im Review selbst erkannt |
+| 2026-12-08 | /nq-tag-review-live | sweep | 2 | 08.12.: 608 / 2.960, 235 / 3.535, Volumen 3.000+, Order 73 am Hoch selbst |
+| 2026-12-08 | /nq-tag-review-live | shift | 2 | 08.12.: Strukturbruch 15:56 selbst |
+| 2026-12-08 | /nq-tag-review-live | retest-footprint | 1 | 08.12.: «Footprint unklar» bei T1/T2 selbst; T2 «leichte Erschöpfung» ohne vorherigen Druck (92 / 1.942 … 45 / 1.669), Kriterium nach Erklärung; sauberer Retest 16:16–16:19 im Review selbst |
+| 2026-12-08 | /nq-tag-review-live | stop-ziel | 1 | 08.12.: Docht 85 (T1) bzw. Stop 120 (T2) selbst gemessen, trotzdem gehandelt |
+| 2026-12-08 | /nq-tag-review-live | stufe | 2 | 08.12.: beide Trades B selbst |
+| 2026-12-08 | /nq-tag-review-live | disziplin | 0 | 08.12.: Regelbruch 2× Stop > 50 und B-Setups; Langeweile / «getrieben»; Stop 50 → 120 verschoben (?); 2-Verluste-Ende eingehalten |
