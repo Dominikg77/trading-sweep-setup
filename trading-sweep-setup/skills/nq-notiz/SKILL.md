@@ -35,7 +35,7 @@ Kein Mentor-Prinzip mit Bewertung und **kein Skill-Log**: Es wird nichts bewerte
 - ➕ ergänzt (steht dort nicht oder nur knapp)
 - ⚠️ widerspricht → «Plan gilt:» mit der Planaussage. Die Abweichung sichtbar lassen, nicht glätten.
 
-Entscheide des Nutzers, die den Plan bewusst ändern (z. B. Big Order ab 60, News-Tage ab 85, ab 100 starkes Signal – Entscheid 05.12.2026), gelten als ✅ mit Hinweis auf den Entscheid.
+Zuerst `mentor/regel-stop-80.md` lesen: Diese Datei enthält die aktuellen Entscheide des Nutzers (z. B. Big Order ab 85 an allen Tagen, Stop max. 80, Ziel 350, Entscheid 29.12.2026) und geht vor Plan und Leitfaden. Was damit übereinstimmt, gilt als ✅ mit Hinweis auf den Entscheid.
 
 ### 4. Notiz speichern
 Pfad: `lernapp/notizen/<themaId>.md` (eine Datei pro Thema, chronologisch ergänzt). Gibt es die Datei, zuerst lesen und ergänzen, nie überschreiben; Doppeltes zusammenführen. Format pro Eintrag:

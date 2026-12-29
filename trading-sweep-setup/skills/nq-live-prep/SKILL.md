@@ -55,6 +55,7 @@ Ohne Screenshots H1, M15, M5, M1 → zuerst darum bitten.
 5. Ergänzte Level-Liste: Vortag H/L, Premarket H/L, H1-Extreme, M15-Zonen (Preis + Grund).
 6. Szenario A (wahrscheinlicher) und B: Sweep wo → Shift ab wo → Retest-Zone → SL / TP.
 7. Skizzen H1, M15, M5, M1 (SVG) mit den Szenarien.
+   - **Immer weisser Hintergrund (jedes Bild, nie transparent oder schwarz):** erstes Element `<rect width="100%" height="100%" fill="#FFFFFF"/>`, alle Farben als feste Hex-Werte (keine Theme-Variablen, keine `c-*`- oder Textklassen). Text #1F1F1F, Linien #666666, Long #2E7D32, Short #C62828.
 8. No-Trade-Bedingungen für heute (Cash-Open-Regel, News, Tagesziel).
 9. Reflexionsfrage.
 

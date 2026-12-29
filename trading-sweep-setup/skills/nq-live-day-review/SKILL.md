@@ -27,6 +27,7 @@ Ohne Screenshots der Trades → zuerst darum bitten. Hat der Nutzer Punkte schon
 
 **Phase 2 (nach meiner Antwort) – immer in diesem Schema:**
 1. **M1-Skizze (SVG)** mit allen möglichen Setups des Tages, chronologisch nummeriert ① ② ③: Level, Zonen, Sweep (●), Entry (▲ grün Long / ▼ rot Short), Weg zum Ziel gestrichelt. Gehandelte Fehl-Entries mit ✕ markieren.
+   - **Immer weisser Hintergrund (jedes Bild, nie transparent oder schwarz):** erstes Element `<rect width="100%" height="100%" fill="#FFFFFF"/>`, alle Farben als feste Hex-Werte (keine Theme-Variablen, keine `c-*`- oder Textklassen). Text #1F1F1F, Linien #666666, Long #2E7D32, Short #C62828.
 2. `## Kontext`: H1 (Trend, geholte Level), M15 (Range, Zonen/Locations mit Orders), Rahmen (Tagestyp, News, Risk), Tagesablauf in 1–2 Sätzen.
 3. `## Was richtig war`: konkret, mit Zahlen. Bestätigen, was ich in Phase 1 selbst erkannt habe.
 4. `## Was besser werden muss`: Location, Stop/Docht, Footprint, Kopf, je mit Quellenbezug. Lücken zuerst als Hinweis-Frage (Hinweis-Leiter max. 2 Runden). Die gehandelten Trades hier kurz einordnen; ⚠️ für Unklares (z. B. Stop verschoben?).

@@ -1,6 +1,6 @@
 # Plan · NQ Lernapp & Lernmethodik
 
-Status: **Entwurf, Entscheide eingetragen** · erstellt 05.12.2026 · zuletzt ergänzt 05.12.2026 (Zusatzwissen + /nq-notiz) · Umsetzung offen
+Status: **Entwurf, Entscheide eingetragen** · erstellt 05.12.2026 · zuletzt ergänzt 08.12.2026 (Prüfung, Erklärung/Eselsbrücke, Haiku, --erklaeren/--schwach)
 
 Ziel: Das Setup Sweep → Shift → Retest nicht nur im Research und Live anwenden, sondern gezielt **üben**: Karteikarten, Übungen mit Grafiken (Footprint, M1-Skizzen, eigene Chart-Ausschnitte), die Fehler, die im Research und Live immer wieder vorkommen, und **geprüftes Zusatzwissen** (FVG, Marktphasen, Fairer Preis, News …).
 
@@ -29,11 +29,11 @@ Research / Replay / Live ──(Learnings, Fehler)──────────
                                                             ▼
 mentor/lernprofil.md + skill-log.md ──► /nq-trading-lernapp ──► NQ Lernapp
         ▲                                     ▲                    │
-        │                     Eingang ──(Freigabe durch dich)      │ Üben, Leitner
+        │                     Eingang ──(Freigabe durch dich)      │ Üben, Leitner, Prüfung
         │                        ▲                                 │
         │       /nq-notiz, Chat-Erklärungen, neue Begriffe         │
         │                                                          │
-        └──── /nq-woche-review-live · /nq-trading-zusammenfassung ◄┘ (Trefferquoten, Boxen)
+        └──── /nq-woche-review-live · /nq-trading-zusammenfassung ◄┘ (Trefferquoten, Boxen, Noten, Erklärungen)
 ```
 
 Jeder Fehler aus dem Research wird zu Lernmaterial. Zusatzwissen geht über den Eingang, damit nur in die App kommt, was du wirklich brauchst. Die Ergebnisse aus der App fliessen zurück in Wochen-Review und Zusammenfassung. So siehst du, ob ein Muster nur «verstanden» oder wirklich **automatisch** ist.
@@ -56,7 +56,7 @@ Jeder Fehler aus dem Research wird zu Lernmaterial. Zusatzwissen geht über den 
 - **Vor der Session (5–10 Min):** fällige Karten in der App.
 - **Nach Research oder Review:** `/nq-trading-lernapp` → neue Fehler werden zu Karten, Eingang kurz durchgehen. Danach eine kurze Runde «Baustellen».
 - **Wenn dir etwas einfällt oder erklärt wurde:** `/nq-notiz` → landet im Eingang.
-- **Wochenende:** eine gemischte Übungsrunde (20 Fragen, Timer) + `/nq-trading-zusammenfassung --light`.
+- **Wochenende:** eine Prüfungssimulation (Mittel, Gemischt) + `/nq-trading-zusammenfassung --schwach` oder `--light`.
 
 ---
 
@@ -83,6 +83,7 @@ Jeder Fehler aus dem Research wird zu Lernmaterial. Zusatzwissen geht über den 
 | Karteikarten | Text, Lückentext | + **Bild auf der Vorderseite** |
 | Filter | Thema | + **Kern / Zusatz / alle** |
 | Neuer Button | – | **«Baustellen üben»** (nur Inhalte mit Tag `baustelle`) |
+| Prüfung, Erklärung | (in HR nachträglich ergänzt) | seit 08.12. ebenfalls drin, siehe Abschnitt 12 |
 
 ### Neue Fragetypen
 
@@ -129,9 +130,11 @@ Farben wie in den Skizzen: Grün = Long, Rot = Short. Zahlen nur aus echten Trad
 | `faecher` | ein Eintrag `nq` | – |
 | `lernstand/nq` | Teile, Themen mit Status rot/gelb/grün, nächste Schritte, Log | `baustellen[]`, Thema-Feld `art` (`kern` / `zusatz`) |
 | `decks` | Karteikarten pro Thema | `svg` oder `bild` (Chart-Ausschnitt), `tags` (`baustelle`, `kontrast`, `disziplin`, `zusatz`), `quelle` |
-| `uebungen` | Fragen pro Thema | Typen `bild`, `kerze`, `situation`; `svg` oder `bild`, `tags`, `quelle` |
+| `uebungen` | Fragen pro Thema | Typen `bild`, `kerze`, `situation`; `svg` oder `bild`, `tags`, `quelle`; optional `level` (`easy`/`medium`/`hard`) |
 | `progress/nq` | Leitner-Boxen, Tageslog | – |
-| `ergebnisse/nq` | Runden, Trefferquote pro Frage | – |
+| `ergebnisse/nq` | Runden, Trefferquote pro Frage (`n`, `ok`, `lastOk`, `last`) | Prüfungsresultate fliessen hier zusätzlich ein |
+| `exams/nq` | Prüfungssimulationen `{runs:[…]}`, max. 30 | **neu 08.12.** (Abschnitt 12) |
+| `explanations/nq__<id>` | gespeicherte Erklärungen, Eselsbrücken, Rückfragen | **neu 08.12.** (Abschnitt 12) |
 
 Der Eingang liegt **nicht** in der App, sondern nur im Projekt (`lernapp/_eingang.md`). In der App steht nur, was freigegeben ist.
 
@@ -181,7 +184,7 @@ Zusatz-Inhalte zählen **nicht** in die Setup-Sicherheit (Ring). In der App kann
 2. `mentor/skill-log.md` → Einträge mit Score 0 und 1
 3. `research/*/trades/*.md` → Learnings, «Besserer Entry», Fehler je Schritt
 4. `research/*/…_auswertung.md` und `live/KWXX/` → Learnings, Wochen-Verbesserung
-5. App-Ergebnisse (`ergebnisse/nq`) → Fragen, die du in der App wiederholt falsch hast
+5. App-Ergebnisse (`ergebnisse/nq`, `exams/nq`) → Fragen, die du in der App wiederholt falsch hast
 6. `lernapp/_eingang.md` → nur Einträge mit Status `freigegeben`
 
 ### Regeln für neue Inhalte
@@ -250,12 +253,14 @@ lernapp/
   uebungen/U_<thema>.md Sicherung aller Übungen (Text + SVG + Lösung)
 mentor/zusammenfassung/
   JJJJ-MM-TT_zusammenfassung[-light].md
+  erklaeren/<thema>.md  aus --erklaeren
+  schwachstellen.md     aus --schwach (wird jedes Mal neu geschrieben)
 dev/nq-lernapp/
   _plan.md              dieser Plan
 ```
 
 - Alles startet leer. HR-Dateien werden nicht kopiert.
-- Die md-Dateien sind die Sicherung. Geht die App-Datenbank verloren, kann der Skill sie daraus neu befüllen.
+- Die md-Dateien sind die Sicherung. Geht die App-Datenbank verloren, kann der Skill sie daraus neu befüllen. (Prüfungsläufe und gespeicherte Erklärungen sind nur in der App gespeichert.)
 - Chart-Ausschnitte liegen als Bild beim App-Artefakt. In `K_`/`U_` und in den Notizen steht der Verweis darauf.
 
 ---
@@ -283,6 +288,8 @@ Screenshots, die du mitschickst, werden als Chart-Ausschnitte verarbeitet. `--ei
 
 **Mentor-Prinzip:** Vor dem Erstellen eine Frage: «Welche Baustelle willst du diese Woche üben, und woran merkst du im Chart, dass du sie wieder machst?» Die Antwort fliesst als Karte ein. `-direkt` überspringt die Frage (die Freigabe im Eingang bleibt trotzdem).
 
+**Offen:** Neue Übungen bekommen optional ein Feld `level` (`easy`/`medium`/`hard`) für die Prüfungs-Stufe. Ohne das Feld leitet die App die Stufe aus dem Fragetyp ab.
+
 ---
 
 ## 8. Skill `/nq-notiz`
@@ -305,7 +312,7 @@ Für Infos, die du selbst in die Lernapp bringen willst: Erklärungen aus dem Ch
 
 ## 9. Skill `/nq-trading-zusammenfassung`
 
-**Aufruf:** `/nq-trading-zusammenfassung [--light | --full] [--thema ID] [-direkt]`
+**Aufruf:** `/nq-trading-zusammenfassung [--light | --full] [--thema ID] [--erklaeren THEMA] [--schwach [n]] [-direkt]`. Ohne Option: Fragerunde (Letzten Inhalt zusammenfassen · Thema einfach erklären · Meine Schwachstellen · Thema, Bereich oder alles). Details zu den neuen Modi in Abschnitt 12.
 
 **Phase 1 (Mentor-Prinzip):** «Was sind aus deiner Sicht deine 3 grössten Schwächen gerade, und wo siehst du Fortschritt?» Danach erst die Zusammenfassung, mit Abgleich Selbstbild vs. Daten.
 
@@ -323,7 +330,7 @@ Für Infos, die du selbst in die Lernapp bringen willst: Erklärungen aus dem Ch
 - Skizzen zu den Schwächen (SVG)
 - Kernregeln als Spickzettel
 
-**Datenquellen:** Lernprofil, Skill-Log, Research-Trades, Wochen-Reviews, App-Daten, freigegebene Notizen.
+**Datenquellen:** Lernprofil, Skill-Log, Research-Trades, Wochen-Reviews, App-Daten (inkl. `exams`, `explanations`), freigegebene Notizen.
 **Ablage:** `mentor/zusammenfassung/JJJJ-MM-TT_zusammenfassung[-light].md`. Unter 5 Live-Handelstagen keine Trend-Aussagen (Projektregel).
 
 ---
@@ -351,3 +358,45 @@ Für Infos, die du selbst in die Lernapp bringen willst: Erklärungen aus dem Ch
 - [ ] 7. Skill `/nq-trading-zusammenfassung` schreiben, ersten `--light`-Lauf machen
 - [ ] 8. Projektanweisungen (Zeile «Lernen») und Hinweise in Woche-Review / Auswertung / Trade-Research ergänzen
 - [ ] 9. Nach 2 Wochen prüfen: Wird geübt? Sinken die Fehler im Skill-Log? Wird der Eingang regelmässig geleert?
+- [x] 10. Erweiterungen aus der HR Lernapp (08.12.): Prüfung, 💡 Erklärung / Eselsbrücke, Haiku für alle KI-Aufrufe (App publiziert)
+- [ ] 11. Skill-Edits `/nq-trading-zusammenfassung` (`--erklaeren`, `--schwach`) übernehmen (du, über die Vorschlagskarte)
+- [ ] 12. Test-Checkliste in Abschnitt 12 durchgehen
+
+---
+
+## 12. Erweiterungen 08.12.2026 (aus der HR Lernapp übernommen)
+
+### KI-Modell
+Alle KI-Aufrufe der App laufen mit **Haiku**: `const AI={model:'claude-haiku-5-5',modelTier:'quick',effort:'low'}`. Das gilt für Freitext bewerten (Üben und Prüfung), «Warum?» prüfen, Erklärungen und das Chatfeld. Frage und Lösung sind immer vorgegeben, Haiku vergleicht bzw. erklärt nur.
+
+### Tab «Prüfung»
+- **Setup:** Bereich (Kern/Zusatz/alle) · Umfang Mittel 20 / Gross 40 · Stufe Leicht / Gemischt / Schwer · Zeitdruck Normal / Knapp (−20 %) / Ohne Limit. Die letzte Wahl wird gemerkt.
+- **Stufe:** Feld `level` (`easy`/`medium`/`hard`) an der Übung. Fehlt es: Richtig/Falsch = leicht, Auswahl (mc, bild, kerze, situation) = mittel, Freitext = schwer.
+- **Auswahl:** gleichmässig über die Themen, passende Stufe zuerst, sortiert nach Thema und Typ (Richtig/Falsch → Auswahl → Freitext).
+- **Zeit:** 60 / 90 / 240 s pro Typ, aufgerundet auf 5 Minuten. Die Endzeit wird gespeichert, bei 0:00 wird automatisch abgegeben. Eine laufende Prüfung übersteht das Neuladen (localStorage).
+- **Ablauf:** Deckblatt → fixes Band mit Uhr («knapp» ab 5 Min), Fragen-Navigator, Markieren, Tasten (Pfeile, 1–4, M) → Übersicht vor der Abgabe → Bestätigung.
+- **Bewertung:** Auswahl und Richtig/Falsch 1 Punkt, Freitext 2 Punkte (Haiku, 3 parallel, sonst selbst bewerten). Note = 1 + 5 × Punkte / Maximum, bestanden ab 4.0.
+- **Auswertung:** Note, Punkte, Zeit · pro Thema (schwächstes zuerst) und pro Fragetyp · «Auf einen Blick» · «Nachlesen» mit Filter · «Nur Fehler wiederholen» · Notenverlauf im Prüfungs-Tab und im Lernstand.
+- **Speichern:** `exams/nq` = `{runs:[{id, date, time, label, size, level, pressure, dur, used, auto, points, max, open, pct, grade, passed, topics, items:[{id, a, p, max, flag, fb}]}]}`, max. 30 Läufe. Jede Frage zusätzlich in `ergebnisse/nq` (`n`, `ok`, `lastOk`, `last`).
+
+### Knopf «💡 Erklärung / Eselsbrücke»
+- **Wo:** Üben (nach der Antwort und in «Nochmals anschauen»), Karteikarten (aufgedeckt), Prüfung (unter «Nachlesen»).
+- **Ein Klick:** Eine gespeicherte Erklärung wird sofort gezeigt, ohne KI-Aufruf. Sonst schreibt Haiku 2–4 Sätze und nennt bei falscher Antwort den Denkfehler.
+- **Mehr:** Eselsbrücke · Lösungsweg (max. 5 Schritte, z. B. Setup-Schritte 1–5) · Zusammenhang und Abgrenzung · «Anders erklären» mit Chart-Beispiel (beliebig oft).
+- **Chatfeld** «Noch unklar? Frag hier kurz nach …», Enter schickt ab, die Antwort wird gestreamt.
+- **Regeln für Haiku:** kurz, die Lösung der App gilt, keine Regeln, Schwellen oder Zahlen, die nicht im Trading Plan oder Leitfaden stehen, «Cash-Open», nur **fett** und Listen.
+- **Speichern (automatisch):** Jede fertige Erklärung und jede Chat-Antwort wird ohne Knopf gespeichert (Fehlermeldungen nicht). Im Panel steht «✓ Automatisch gespeichert». «Nicht behalten» leert die gespeicherte Fassung, beim nächsten Klick wird neu erklärt. Dokument `explanations/nq__<id>` = `{subject:"nq", id, kind:"question"|"card", topicId, topic, question, parts:[{type:"short"|"mnemonic"|"steps"|"context"|"alt", text}], chat:[{q,a}], date}`. Texte max. 3000 Zeichen, die letzten 10 Rückfragen.
+
+### `/nq-trading-zusammenfassung` erweitert
+- **Für alle Modi:** nur Projekt-Inhalt (sonst als Ergänzung markiert oder nachfragen), Beginn mit «Einfach gesagt:», mind. eine Eselsbrücke, gespeicherte `explanations` mitlesen (Eselsbrücken markiert übernehmen, Rückfragen = was unklar war).
+- **`--erklaeren THEMA`:** ½–1 Seite: Einfach gesagt · Kernidee · Chart-Beispiel · Eselsbrücke · Ablauf · Nicht verwechseln mit … · Dein Knackpunkt · Mini-Check (3 Fragen). Ablage `mentor/zusammenfassung/erklaeren/<thema>.md`.
+- **`--schwach [n]`:** Fehler aus `ergebnisse/nq`, `exams/nq`, Box 1 mit n ≥ 2, Lernprofil, `explanations`. Gewichtung: zuletzt falsch > Fehlerquote > Anzahl > Status. Pro Thema: Wo es hakt · Richtig ist · Warum man sich vertut · Eselsbrücke · Mini-Check (2) · Quelle, am Schluss 3 nächste Schritte. Ablage `mentor/zusammenfassung/schwachstellen.md` (wird neu geschrieben).
+- **Token sparen:** `project_search` vor `project_read`, App-Daten gezielt mit `db_get`/`db_query`.
+
+### Test-Checkliste
+- [ ] Prüfung Mittel/Gemischt/Normal starten, Tab wechseln und neu laden: Uhr läuft weiter
+- [ ] Antworten ändern, markieren, Tasten 1–4 / Pfeile / M, Übersicht, Abgeben
+- [ ] Freitext-Bewertung mit Fortschritt, Note, Nachlesen-Filter, «Nur Fehler wiederholen»
+- [ ] Notenverlauf im Lernstand
+- [ ] 💡 in Üben, «Nochmals anschauen», Karteikarten, Nachlesen; Mehr-Knöpfe, Chat → «✓ Automatisch gespeichert»; «Nicht behalten» → nächster Klick erklärt neu
+- [ ] Beim zweiten Öffnen kein KI-Aufruf mehr (sofort sichtbar)

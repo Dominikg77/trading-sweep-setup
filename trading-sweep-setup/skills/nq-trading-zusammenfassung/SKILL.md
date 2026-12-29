@@ -87,6 +87,7 @@ Genau eine Sache, konkret und beobachtbar.
 - Baustellen mit Verlauf seit Beginn (erste Erwähnung, Häufigkeit, letzte Erwähnung, Fortschritt)
 - App-Teil: Trefferquote pro Thema (Kern/Zusatz getrennt), die 5 häufigsten Fehlfragen, Leitner-Verteilung
 - Zu jeder Top-Schwäche eine M1-Skizze als SVG (beschriftet, Grün = Long, Rot = Short, Werte nur aus der Quelle)
+- Jedes Bild in diesem Skill (Skizzen und Diagramme) hat immer einen weissen Hintergrund, nie transparent oder schwarz: erstes Element `<rect width="100%" height="100%" fill="#FFFFFF"/>`, nur feste Hex-Farben (keine Theme-Variablen oder Klassen)
 - Kernregeln als Spickzettel (max. 10 Zeilen)
 
 `--thema ID`: nur dieses Thema bzw. diesen Skill, im Format von `--full`.

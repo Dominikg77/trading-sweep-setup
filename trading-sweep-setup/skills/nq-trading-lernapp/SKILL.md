@@ -15,8 +15,9 @@ Sprache Deutsch (Schweiz, «ss»). Preise mit Punkt, Abstände in Ticks, Footpri
 
 - App: «NQ Lernapp» · Slug `e1530add-8dfe-4db8-a443-46286d9c3a86` · https://claude.ai/artifact/UpnzLPSHFyVwEg4SBTmU21
 - Datenbank-Tools: `db_get`, `db_list`, `db_query`, `db_write` (über ToolSearch laden: `select:mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_list,mcp__claude-artifacts__db_query,mcp__claude-artifacts__db_write`).
-- Schwellen (Entscheid 05.12.2026, gilt vor Leitfaden 85 und Plan-PDF 100): Delta im Push > 500 (min. 250) · Volumen ≥ 2000/Kerze · **Big Order ab 60, News-Tage ab 85, ab 100 starkes Signal** · Stop max. 50 Ticks · Ziel 300–400 Ticks bzw. nächstes Level · kein Entry, solange Kerzen > 3× Stop (Cash-Open).
-- Bei Widerspruch zwischen Leitfaden und Trading Plan gilt der Plan.
+- Schwellen: immer zuerst `mentor/regel-stop-80.md` lesen, diese Datei geht vor Plan-PDF und Leitfaden. Stand 29.12.2026: **Big Order ab 85 an allen Tagen**, auf oder hinter dem Level, höchstens 10 Ticks davor · Level 15:30–18:00 geholt · Shift Pflicht · Delta > 500 (min. 250) und Volumen ≥ 2000/M1-Kerze nur optional · Setup und Entry im S15 · Stop max. 80 Ticks hinter dem ganzen Retest · Ziel 350 ganz oder halb, Rest bis zum alten Level · BE bei 350 oder nach dem nächsten tieferen Hoch / höheren Tief · kein Entry, solange Kerzen > 3× Stop (Cash-Open) · Fed-Tag kein Trade.
+- Volley: Zusatz-Thema `volley`, nur Research. In Übungen nie als live erlaubt darstellen.
+- Bei Widerspruch gilt: `mentor/regel-stop-80.md` vor Trading Plan vor Leitfaden.
 
 ## Datenmodell (App)
 
